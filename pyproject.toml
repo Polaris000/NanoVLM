@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanovlm"
+version = "0.1.0"
+description = "A tiny, from-scratch vision-language model, built up in 5 architectural steps and 4 task steps -- in the spirit of micrograd/nanoGPT."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "pillow>=10.0",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "plotly>=5.18",
+    "pandas>=2.1",
+    "scikit-learn>=1.3",
+    "scipy>=1.11",
+    "seaborn>=0.13",
+]
+
+[project.scripts]
+nanovlm-train = "nanovlm.train:main_cli"
+
+[tool.setuptools.packages.find]
+include = ["nanovlm*"]

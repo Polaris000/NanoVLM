@@ -107,8 +107,8 @@ cfg = config.build_config("baseline", dataset_version="my_task")
 train.main(cfg)
 ```
 
-See `examples/` for two runnable examples: loading pre-rendered images and generating synthetic data
-on-the-fly. Both achieve 95%+ accuracy in seconds.
+See [`examples/example_digit_parity.py`](examples/example_digit_parity.py) for a runnable end-to-end
+example generating synthetic data on the fly (achieves 95%+ accuracy in seconds).
 
 The only constraint: each example returns `(img_tensor[C,H,W], dec_in, dec_tgt, task_or_None, answer_str)`.
 The `img_channels` config (default 1 for grayscale) is threaded into every model automatically, so RGB photos

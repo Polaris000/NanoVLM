@@ -1,2 +1,2 @@
 # Exclude exported Plotly HTML curves from GitHub Linguist language statistics
-assets/*.html linguist-generated=true
+assets/*.html linguist-vendored linguist-generated
